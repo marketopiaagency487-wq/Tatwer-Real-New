@@ -68,6 +68,9 @@ export default function ContactForm() {
     <Card id="contact-form" className="shadow-2xl border-0 bg-card my-0 transition-all duration-500 hover:shadow-3xl">
       <CardHeader className="pb-0 space-y-0">
         <CardTitle className="text-2xl font-bold text-foreground my-0 text-center">احجز استشارة</CardTitle>
+        <p className="text-xs text-muted-foreground text-center mt-2">
+          أسعار الشركة الرسمية — بدون أي عمولة من العميل · فريق مبيعات معتمد
+        </p>
       </CardHeader>
       <CardContent className="my-0">
         <form onSubmit={handleSubmit} className="space-y-5">
