@@ -9,7 +9,7 @@ import { useToast } from "@/hooks/use-toast"
 import { trackFormLead } from "@/lib/tracking"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 
-const WK = "YOUR_WEB3FORMS_KEY" // TODO: حط مفتاح Web3Forms الجديد هنا
+const WK = "65aeb150-4b9c-41be-b879-537d47209334" // TODO: حط مفتاح Web3Forms الجديد هنا
 
 export default function ContactForm() {
   const [loading, setLoading] = useState(false)
